@@ -18,8 +18,9 @@ This repository contains documentation for a **Sales Application scenario** impl
 - Database views, functions, and calculation views in Business Application Studio
 
 ## Documentation
-All steps, design screenshots, and calculation view outputs are included in the Word document:  
-[`Sales_Application_Documentation.docx`](./Sales_Application_Documentation.docx)
+All steps, design screenshots, and calculation view outputs are included in (from 01-70)
+https://github.com/palashwani10/SAP-Business_Technology_Platform 
+
 
 ## Notes
 - SAP BTP projects cannot be executed on GitHub.
